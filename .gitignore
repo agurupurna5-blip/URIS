@@ -1,0 +1,7 @@
+.next
+node_modules
+.env.local
+next-env.d.ts
+*.log
+# Service account keys
+firebase-admin-service-account.json
